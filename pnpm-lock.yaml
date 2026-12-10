@@ -198,8 +198,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@fontsource/roboto':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
       '@nanostores/react':
         specifier: ^2.0.1
         version: 2.0.1(nanostores@1.5.5)(react@19.3.1)
@@ -1212,8 +1212,8 @@ packages:
   '@fontsource/chelsea-market@5.3.1':
     resolution: {integrity: sha512-NTUwtY6xOVpmafoGobJTRTVStKPUwFx3Cli/HM5IXMalQlW5HADFDDkVmHZEPmVVAjKTr6W3YDKY/x+YXC8ycA==}
 
-  '@fontsource/roboto@5.3.0':
-    resolution: {integrity: sha512-BapRJOWYP+LZ21zp+wBQjfpPYKRoxc4LspJ/RLuI+HSMBD5u/X4O+ESDrSvEqDSy0rAl7GwBJ+09mdc16cVQ1Q==}
+  '@fontsource/roboto@5.3.1':
+    resolution: {integrity: sha512-tkzW42hwQnrcWdr3yjZldgTslD3z9l8z93BE478r/hAWTDKoq4fZR6tgAaGVheYH8j+M/ffa8R8iaDPsau2fyw==}
 
   '@google-cloud/cloud-sql-connector@1.12.0':
     resolution: {integrity: sha512-cUrI+6StY8F/dQB5Lujrl9TFYibDZGGWvPp1aHhvLn4btOlbflxdHoZ6NDWeWySCNtnOYhoiZNQfK4qPC5moBw==}
@@ -7298,7 +7298,7 @@ snapshots:
 
   '@fontsource/chelsea-market@5.3.1': {}
 
-  '@fontsource/roboto@5.3.0': {}
+  '@fontsource/roboto@5.3.1': {}
 
   '@google-cloud/cloud-sql-connector@1.12.0(supports-color@7.2.0)':
     dependencies:
