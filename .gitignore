@@ -6,4 +6,5 @@
 build
 coverage
 dist
+gha-creds-*.json
 node_modules
