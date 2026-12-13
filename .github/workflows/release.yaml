@@ -4,12 +4,17 @@ on:
 jobs:
   release:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
     environment: production
     if: github.ref == 'refs/heads/main'
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: $/.github/actions/setup
       - run: node --run build
+      - uses: google-github-actions/auth@v3.0.0
+        with:
+          workload_identity_provider: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: firebase-deploy@tasks-3e65d.iam.gserviceaccount.com
       - run: node --run deploy
-        env:
-          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
