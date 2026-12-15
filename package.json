@@ -22,7 +22,7 @@
     "@react-router/node": "^8.5.4",
     "@sentry/react-router": "^11.27.0",
     "classnames": "^2.5.1",
-    "es-toolkit": "^1.53.2",
+    "es-toolkit": "^1.54.0",
     "firebase": "^13.5.0",
     "isbot": "^5.2.5",
     "localforage": "^1.10.0",
