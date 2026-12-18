@@ -23,7 +23,7 @@
     "@sentry/react-router": "^11.27.0",
     "classnames": "^2.5.1",
     "es-toolkit": "^1.54.0",
-    "firebase": "^13.5.0",
+    "firebase": "^13.5.1",
     "isbot": "^5.2.5",
     "localforage": "^1.10.0",
     "nanostores": "^1.5.5",
