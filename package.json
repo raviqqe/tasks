@@ -7,7 +7,7 @@
     "start": "react-router dev",
     "build": "react-router typegen && tsc && react-router build",
     "preview": "vite preview",
-    "lint": "biome ci && knip",
+    "lint": "biome ci --error-on-warnings && knip",
     "test": "vitest --coverage",
     "deploy": "firebase deploy"
   },
