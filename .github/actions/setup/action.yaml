@@ -11,4 +11,4 @@ runs:
         cache: pnpm
         node-version-file: package.json
     - run: pnpm i --frozen-lockfile
-      shell: bash
+      shell: sh
