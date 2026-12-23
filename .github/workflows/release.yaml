@@ -7,7 +7,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    environment: production
+    environment: release
     if: github.ref == 'refs/heads/main'
     steps:
       - uses: actions/checkout@v7.0.1
