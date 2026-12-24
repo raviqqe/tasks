@@ -243,8 +243,8 @@ importers:
         specifier: ^8.5.5
         version: 8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-spinners:
-        specifier: ^0.17.1
-        version: 0.17.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^0.18.0
+        version: 0.18.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.6.11
@@ -5055,8 +5055,8 @@ packages:
       react-dom:
         optional: true
 
-  react-spinners@0.17.1:
-    resolution: {integrity: sha512-YktwnYeMWpvior5/MCyl+gbFuIK98PLfsZ0sp92t15r4nMpWpXj77YyJiBiD2EM3Lcz1lNjpqICjt8gMGtxclw==}
+  react-spinners@0.18.0:
+    resolution: {integrity: sha512-+JYlWJCsUp+DfZTEp7WGSCYx23GY2olJpxM1WUYTAIg7p03pluOEaEgAy3pp7lMgFWiUzYctU21BvlXpjXseew==}
     peerDependencies:
       react: ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
       react-dom: ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -10982,7 +10982,7 @@ snapshots:
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
       react-dom: 19.3.1(react@19.3.1)
 
-  react-spinners@0.17.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-spinners@0.18.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
