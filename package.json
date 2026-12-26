@@ -24,7 +24,7 @@
     "classnames": "^2.5.1",
     "es-toolkit": "^1.54.0",
     "firebase": "^13.5.1",
-    "isbot": "^5.2.6",
+    "isbot": "^5.2.7",
     "localforage": "^1.10.0",
     "nanostores": "^1.5.5",
     "react": "^19.3.1",
@@ -34,7 +34,7 @@
     "react-spinners": "^0.18.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "@raviqqe/biome-config": "^2.0.29",
     "@raviqqe/react-tsconfig": "^2.0.5",
     "@react-router/dev": "^8.5.5",
@@ -46,10 +46,10 @@
     "@vitest/coverage-v8": "^5.1.2",
     "firebase-tools": "^16.0.1",
     "jsdom": "^31.3.0",
-    "knip": "^6.14.2",
+    "knip": "^6.58.0",
     "typescript": "^7.1.2",
     "typescript-plugin-css-modules": "^5.3.1",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2"
   },
