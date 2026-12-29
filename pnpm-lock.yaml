@@ -195,8 +195,8 @@ importers:
         specifier: ^3.2.2
         version: 3.2.2(react@19.3.1)
       '@fontsource/chelsea-market':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource/roboto':
         specifier: ^6.0.0
         version: 6.0.0
@@ -1209,8 +1209,8 @@ packages:
   '@firebase/webchannel-wrapper@1.0.7':
     resolution: {integrity: sha512-phBFwieDLvkZGYN9CE9ZFNEIoBVksprzsnCzQejCmCHtgwCXReeuRpoEGN9C4EbhONztv8NRV1tau6Rb9pONwQ==}
 
-  '@fontsource/chelsea-market@5.3.1':
-    resolution: {integrity: sha512-NTUwtY6xOVpmafoGobJTRTVStKPUwFx3Cli/HM5IXMalQlW5HADFDDkVmHZEPmVVAjKTr6W3YDKY/x+YXC8ycA==}
+  '@fontsource/chelsea-market@6.0.0':
+    resolution: {integrity: sha512-ozzZjRrJhzllj94Gp8rpCYmxKh1TBcs/cFECQtGt2kyZdX/LV8IJENaiD/NkYa5PkSzRfJQxTjk8/eyps3gtwQ==}
 
   '@fontsource/roboto@6.0.0':
     resolution: {integrity: sha512-uqV0HuNQAONFeDFZ/cxkoT4pC0ftETpTV9E5Gj2djuFqQFW+DCrIxpokx7z/vSMu9s5FubN2UOpFiVocUD/QhQ==}
@@ -7175,7 +7175,7 @@ snapshots:
 
   '@firebase/webchannel-wrapper@1.0.7': {}
 
-  '@fontsource/chelsea-market@5.3.1': {}
+  '@fontsource/chelsea-market@6.0.0': {}
 
   '@fontsource/roboto@6.0.0': {}
 
